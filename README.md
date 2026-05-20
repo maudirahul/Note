@@ -1,4 +1,4 @@
-How to Run the Project
+How to Run the Project ( This is for the code dubugging assessment)
 Clone the repository:
 
 Bash
@@ -70,3 +70,35 @@ POST /login - Simulates a login gatekeeper.
 POST /sum - Accepts { "a": number, "b": number } and returns their sum.
 
 GET /external-data - Safely resolves a mock asynchronous data fetch.
+-------
+
+                             **Notes Management System**
+A clean, responsive, and minimalist full-stack Notes Management System built for the Full-Stack Developer Assessment. This application features a modular single-page workspace optimized for real-time search, robust validation, and instant database synchronization.  
+**🛠️ Tech Stack**
+Frontend:
+React.js (Vite) + Tailwind CSS  
+Backend:
+Node.js + Express.js  
+Database: MongoDB  
+**🚀 Core Features**
+ImplementedNotes Listing: Displays all saved notes showing titles, truncated body previews, and formatted timestamps. 
+Dynamic Sorting: Automatically sorts notes by the most recently modified (updatedAt descending).  Complete CRUD: Seamless creation, individual viewing, inline editing, and deletion of notes. 
+Dual-Tier Validation: Prevent empty notes on both frontend and backend layout layers with clear alert error messages. 
+Instant Search: High-performance title and content keyword lookups powered by MongoDB $regex indexing.  Responsive Dark UI: Crafted around accessible, clean dark aesthetic custom properties to maintain visual symmetry across devices. 
+
+**💻 Quick Start & Run Guide**
+**🔌Prerequisites**
+Ensure you have Node.js and MongoDB installed and running on your local machine. 
+1. Run the Backend Server
+2. cd notes-backend
+**npm install**
+Create a .env file in the root of your notes-backend/ directory:Code snippetPORT=5000
+MONGO_URI=mongodb://localhost:27017/notes-app
+3.Start the application
+**npm start**
+4. Run the Frontend Client
+Open a second terminal window and run:
+cd notes-frontend
+**npm install**
+**npm run dev**
+Open the logged link in your browser
